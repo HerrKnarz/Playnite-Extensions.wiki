@@ -1,4 +1,4 @@
-## Supported websites
+# Supported websites
 
 The following websites are supported in the add and/or search functionality. "Add" means to automatically find a link to the game based on information stored in Playnite (mostly the name of the game). "Search" means opening a search dialog with results for the search term (game name or manually entered text in the dialog). The version column in the following table displays the version of the add-on the support was added.
 
