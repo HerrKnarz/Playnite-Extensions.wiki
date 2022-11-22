@@ -26,15 +26,15 @@ The following websites are supported in the add and/or search functionality. "Ad
 | Wikipedia               | yes                                                   | yes                               | v0.4        |
 | Zophar's Domain (Music) | no (would need manual matching of platform names)     | yes                               | v1.6        |
 
-#### Settings
+### Settings
 
 You can toggle all of these websites in the add-on settings. The checkboxes for "Add link" and "search link" toggle if the website is triggered during the "all configured websites" option in the add/search context menu. The checkbox "Show in menu" just toggles the visibility of the website in the add/search context menus. That way you can hide all sites you don't want or disable the ones you don't want to be added automatically (for example wikipedia since the add function often will produce false positives).
 
-#### API keys
+### API keys
 
 Itch and RAWG need an API key for the search function. You can aquire one by creating a user account on the site visit [this page on itch](https://itch.io/user/settings/api-keys) or [this one on RAWG](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account).
 
-### planned support
+## planned support
 
 The following websites will hopefully be supported in the future. Some sites are much more complex, so I probably won't add them all soon.
 
@@ -45,13 +45,13 @@ The following websites will hopefully be supported in the future. Some sites are
 - Nexus Mods (maybe - could set a "Nexus Mods" tag and replace the nexus mods add-on then)
 - OpenCritic
 
-### Won't be supported
+## Won't be supported
 
 The following websites can't be supported for various reasons.
 
 - Arcade History: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
 - GameFAQs: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
 
-## Library links
+# Library links
 
 GOG, itch.io and Steam also have the option to be added as a "library link" if the respective library add-on is used. That means the add-on will add a link to the store page of that game, if it comes from that library. Before you ask: Yes, Epic also has store pages, but the right link unfortunately can't be determined using the game ID stored in Playnite.
