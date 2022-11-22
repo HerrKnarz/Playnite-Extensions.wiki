@@ -1,0 +1,53 @@
+## Supported websites
+
+The following websites are supported in the add and/or search functionality. "Add" means to automatically find a link to the game based on information stored in Playnite (mostly the name of the game). "Search" means opening a search dialog with results for the search term (game name or manually entered text in the dialog). The version column in the following table displays the version of the add-on the support was added.
+
+| **Website**             | **Add**                                               | **Search**                        | **Version** |
+|-------------------------|-------------------------------------------------------|-----------------------------------|-------------|
+| Arcade Database         | yes (only for game roms following MAME naming scheme) | yes                               | v1.5        |
+| Co-Optimus              | no (link contains several variable parts)             | yes                               | v1.3        |
+| Epic                    | yes                                                   | yes                               | v0.7        |
+| Gamer Guides            | yes                                                   | no (scraping not allowed)         | v1.3        |
+| GOG                     | yes                                                   | yes                               | v0.6        |
+| Hardcore Gaming 101     | yes                                                   | yes                               | v0.6        |
+| IGN                     | yes                                                   | no (no proper search page or API) | v1.6        |
+| itch.io                 | no (link contains several variable parts)             | yes (needs API key)               | v0.6        |
+| Lemon Amiga             | no (link doesn't contain game name)                   | yes                               | v1.0        |
+| MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
+| MobyGames               | yes                                                   | yes                               | v0.4        |
+| NEC Retro               | yes                                                   | yes                               | v1.0        |
+| Nintendo Wiki           | yes                                                   | yes                               | v1.6        |
+| PCGamingWiki            | yes                                                   | yes                               | v0.4        |
+| RAWG                    | yes                                                   | yes (needs API key)               | v1.0        |
+| Sega Retro              | yes                                                   | yes                               | v1.0        |
+| SNK Wiki                | yes                                                   | yes                               | v1.6        |
+| Steam                   | no (link contains game id)                            | yes                               | v0.6        |
+| StrategyWiki            | yes                                                   | yes                               | v1.0        |
+| Wikipedia               | yes                                                   | yes                               | v0.4        |
+| Zophar's Domain (Music) | no (would need manual matching of platform names)     | yes                               | v1.6        |
+
+### Settings
+
+You can toggle all of these websites in the add-on settings. The checkboxes for "Add link" and "search link" toggle if the website is triggered during the "all configured websites" option in the add/search context menu. The checkbox "Show in menu" just toggles the visibility of the website in the add/search context menus. That way you can hide all sites you don't want or disable the ones you don't want to be added automatically (for example wikipedia since the add function often will produce false positives).
+
+### API keys
+
+Itch and RAWG need an API key for the search function. You can aquire one by creating a user account on the site visit [this page on itch](https://itch.io/user/settings/api-keys) or [this one on RAWG](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account).
+
+## planned support
+
+The following websites will hopefully be supported in the future. Some sites are much more complex, so I probably won't add them all soon.
+
+- Gamepressure Guides
+- How Long To Beat
+- IGDB (was included till 0.4 but had to be removed because it wasn't working as intended)
+- MAME Smart Database (maybe not, because the site can't be scraped and returns 200 even on non valid links - could only work with a list of mame rom names)
+- Nexus Mods (maybe - could set a "Nexus Mods" tag and replace the nexus mods add-on then)
+- OpenCritic
+
+## Won't be supported
+
+The following websites can't be supported for various reasons.
+
+- Arcade History: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
+- GameFAQs: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
