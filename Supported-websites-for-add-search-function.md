@@ -1,4 +1,4 @@
-## Supported websites
+# Supported websites
 
 The following websites are supported in the add and/or search functionality. "Add" means to automatically find a link to the game based on information stored in Playnite (mostly the name of the game). "Search" means opening a search dialog with results for the search term (game name or manually entered text in the dialog). The version column in the following table displays the version of the add-on the support was added.
 
@@ -51,3 +51,7 @@ The following websites can't be supported for various reasons.
 
 - Arcade History: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
 - GameFAQs: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
+
+# Library links
+
+GOG, itch.io and Steam also have the option to be added as a "library link" if the respective library add-on is used. That means the add-on will add a link to the store page of that game, if it comes from that library. Before you ask: Yes, Epic also has store pages, but the right link unfortunately can't be determined using the game ID stored in Playnite.
