@@ -16,4 +16,4 @@ To enable this feature to virtually any website, you just have to use the bookma
 
 ## Requirements
 
-To use this feature you'll have to hava at least Playnite 10.4 and Link Utilities 1.1 installed. It doesn't work with earlier versions!
+To use this feature you'll need to have at least Playnite 10.4 and Link Utilities 1.1 installed. It doesn't work with earlier versions!
