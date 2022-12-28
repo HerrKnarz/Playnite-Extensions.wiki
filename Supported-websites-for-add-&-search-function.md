@@ -5,14 +5,15 @@ The following websites are supported in the add and/or search functionality. "Ad
 | **Website**             | **Add**                                               | **Search**                        | **Version** |
 |-------------------------|-------------------------------------------------------|-----------------------------------|-------------|
 | Arcade Database         | yes (only for game roms following MAME naming scheme) | yes                               | v1.5        |
-| Co-Optimus              | no (link contains several variable parts)             | yes                               | v1.3        |
+| Co-Optimus              | yes (since 1.8 - if search returns only one result)   | yes                               | v1.3        |
 | Epic                    | yes                                                   | yes                               | v0.7        |
 | Gamer Guides            | yes                                                   | no (scraping not allowed)         | v1.3        |
+| Giant Bomb              | yes                                                   | yes                               | v1.8        |
 | GOG                     | yes                                                   | yes                               | v0.6        |
 | Hardcore Gaming 101     | yes                                                   | yes                               | v0.6        |
 | IGN                     | yes                                                   | no (no proper search page or API) | v1.6        |
-| itch.io                 | no (link contains several variable parts)             | yes (needs API key)               | v0.6        |
-| Lemon Amiga             | no (link doesn't contain game name)                   | yes                               | v1.0        |
+| itch.io                 | yes (since 1.8 - if search returns only one result)   | yes (needs API key)               | v0.6        |
+| Lemon Amiga             | yes (since 1.8 - if search returns only one result)   | yes                               | v1.0        |
 | MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
 | MobyGames               | yes                                                   | yes                               | v0.4        |
 | NEC Retro               | yes                                                   | yes                               | v1.0        |
@@ -21,10 +22,10 @@ The following websites are supported in the add and/or search functionality. "Ad
 | RAWG                    | yes                                                   | yes (needs API key)               | v1.0        |
 | Sega Retro              | yes                                                   | yes                               | v1.0        |
 | SNK Wiki                | yes                                                   | yes                               | v1.6        |
-| Steam                   | no (link contains game id)                            | yes                               | v0.6        |
+| Steam                   | yes (since 1.8 - if search returns only one result)   | yes                               | v0.6        |
 | StrategyWiki            | yes                                                   | yes                               | v1.0        |
 | Wikipedia               | yes                                                   | yes                               | v0.4        |
-| Zophar's Domain (Music) | no (would need manual matching of platform names)     | yes                               | v1.6        |
+| Zophar's Domain (Music) | yes (since 1.8 - if search returns only one result)   | yes                               | v1.6        |
 
 ### Settings
 
