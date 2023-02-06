@@ -4,6 +4,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 
 | **Website**             | **Add**                                               | **Search**                        | **Version** |
 |-------------------------|-------------------------------------------------------|-----------------------------------|-------------|
+| Adventure Gamers        | yes (if search returns only one result)               | yes                               | v2.1        |
 | Arcade Database         | yes (only for game roms following MAME naming scheme) | yes                               | v1.5        |
 | Co-Optimus              | yes (since 1.8 - if search returns only one result)   | yes                               | v1.3        |
 | Epic                    | yes                                                   | yes                               | v0.7        |
@@ -11,7 +12,9 @@ The following websites are supported in the add and/or search functionality. "Ad
 | Giant Bomb              | yes                                                   | yes                               | v1.8        |
 | GOG                     | yes                                                   | yes                               | v0.6        |
 | Hardcore Gaming 101     | yes                                                   | yes                               | v0.6        |
+| HowLongToBeat           | yes (if search returns only one result)               | yes                               | v2.1        |
 | IGN                     | yes                                                   | no (no proper search page or API) | v1.6        |
+| IsThereAnyDeal          | yes                                                   | yes                               | v2.1        |
 | itch.io                 | yes (since 1.8 - if search returns only one result)   | yes (needs API key)               | v0.6        |
 | Lemon Amiga             | yes (since 1.8 - if search returns only one result)   | yes                               | v1.0        |
 | MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
@@ -33,7 +36,11 @@ You can toggle all of these websites in the add-on settings. The checkboxes for 
 
 ### API keys
 
-Itch and RAWG need an API key for the search function. You can aquire one by creating a user account on the site visit [this page on itch](https://itch.io/user/settings/api-keys) or [this one on RAWG](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account).
+Some websites need an API key for the search function. You usually can aquire one by creating a user account on the respective site and visit a special link in your settings.
+
+- IsThereAnyDeal: You have to register a new "app" on [this page](https://new.isthereanydeal.com/apps/create/). Just use any name you want, it's only needed to get the API key.
+- Itch: https://itch.io/user/settings/api-keys
+- RAWG: Visit [this page](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account)
 
 ## planned support
 
@@ -51,7 +58,6 @@ The following websites can't be supported for various reasons.
 
 - Arcade History: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
 - GameFAQs: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
-- How Long To Beat: Their search function uses JavaScript to retrieve the results, they have no public API and the game links contain variable parts unknown to Playnite.
 
 # Library links
 
