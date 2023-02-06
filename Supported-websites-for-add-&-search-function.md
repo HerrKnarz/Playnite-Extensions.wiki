@@ -40,7 +40,6 @@ Itch and RAWG need an API key for the search function. You can aquire one by cre
 The following websites will hopefully be supported in the future. Some sites are much more complex, so I probably won't add them all soon.
 
 - Gamepressure Guides
-- How Long To Beat
 - IGDB (was included till 0.4 but had to be removed because it wasn't working as intended)
 - MAME Smart Database (maybe not, because the site can't be scraped and returns 200 even on non valid links - could only work with a list of mame rom names)
 - Nexus Mods (maybe - could set a "Nexus Mods" tag and replace the nexus mods add-on then)
@@ -52,6 +51,7 @@ The following websites can't be supported for various reasons.
 
 - Arcade History: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
 - GameFAQs: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
+- How Long To Beat: Their search function uses JavaScript to retrieve the results, they have no public API and the game links contain variable parts unknown to Playnite.
 
 # Library links
 
