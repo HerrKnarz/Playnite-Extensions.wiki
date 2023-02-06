@@ -38,27 +38,27 @@ You can toggle all of these websites in the add-on settings. The checkboxes for 
 
 Some websites need an API key for the search function. You usually can aquire one by creating a user account on the respective site and visit a special link in your settings.
 
-- Giant Bomb: You automatically get an API key with your user account. You can access [here](https://www.giantbomb.com/api).
-- IsThereAnyDeal: You have to register a new "app" on [this page](https://new.isthereanydeal.com/apps/create/). Just use any name you want, it's only needed to get the API key.
-- Itch: You can simply generate as many API keys as you like [here](https://itch.io/user/settings/api-keys).
-- RAWG: Visit [this page](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account)
+- **Giant Bomb**: You automatically get an API key with your user account. You can access [here](https://www.giantbomb.com/api).
+- **IsThereAnyDeal**: You have to register a new "app" on [this page](https://new.isthereanydeal.com/apps/create/). Just use any name you want, it's only needed to get the API key.
+- **Itch**: You can simply generate as many API keys as you like [here](https://itch.io/user/settings/api-keys).
+- **RAWG**: Visit [this page](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account)
 
 ## planned support
 
 The following websites will hopefully be supported in the future. Some sites are much more complex, so I probably won't add them all soon.
 
-- Gamepressure Guides
-- IGDB (was included till 0.4 but had to be removed because it wasn't working as intended)
-- MAME Smart Database (maybe not, because the site can't be scraped and returns 200 even on non valid links - could only work with a list of mame rom names)
-- Nexus Mods (maybe - could set a "Nexus Mods" tag and replace the nexus mods add-on then)
-- OpenCritic
+- **Gamepressure Guides**
+- **IGDB** (was included till 0.4 but had to be removed because it wasn't working as intended)
+- **MAME Smart Database** (maybe not, because the site can't be scraped and returns 200 even on non valid links - could only work with a list of mame rom names)
+- **Nexus Mods** (maybe - could set a "Nexus Mods" tag and replace the nexus mods add-on then)
+- **OpenCritic**
 
 ## Won't be supported
 
 The following websites can't be supported for various reasons.
 
-- Arcade History: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
-- GameFAQs: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
+- **Arcade History**: They don't have an URL based search function, no API and the game links contain variable parts unknown to Playnite.
+- **GameFAQs**: They don't allow scraping, have no public API and the game links contain variable parts unknown to Playnite.
 
 # Library links
 
