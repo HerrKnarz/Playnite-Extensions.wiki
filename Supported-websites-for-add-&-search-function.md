@@ -38,9 +38,9 @@ You can toggle all of these websites in the add-on settings. The checkboxes for 
 
 Some websites need an API key for the search function. You usually can aquire one by creating a user account on the respective site and visit a special link in your settings.
 
-- Giant Bomb: https://www.giantbomb.com/api
+- Giant Bomb: You automatically get an API key with your user account. You can access [here](https://www.giantbomb.com/api).
 - IsThereAnyDeal: You have to register a new "app" on [this page](https://new.isthereanydeal.com/apps/create/). Just use any name you want, it's only needed to get the API key.
-- Itch: https://itch.io/user/settings/api-keys
+- Itch: You can simply generate as many API keys as you like [here](https://itch.io/user/settings/api-keys).
 - RAWG: Visit [this page](https://rawg.io/apidocs) and click on "Get API key".(The link on RAWG is personalized to your user account)
 
 ## planned support
