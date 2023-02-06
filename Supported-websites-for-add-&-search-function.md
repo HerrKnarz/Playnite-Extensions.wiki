@@ -45,13 +45,13 @@ Some websites need an API key for the search function. You usually can aquire on
 
 ## planned support
 
-The following websites will hopefully be supported in the future. Some sites are much more complex, so I probably won't add them all soon.
+The following websites will hopefully be supported in the future. Some are much more complex than most sites, so I probably won't add them soon.
 
-- **Gamepressure Guides**
-- **IGDB** (was included till 0.4 but had to be removed because it wasn't working as intended)
+- **IGDB** (was included till 0.4 but had to be removed because it wasn't working as intended. To use the IGDB API you have to create an own web service as a middle man between Playnite and IGDB and I don't know if one website is worth the hassle.)
 - **MAME Smart Database** (maybe not, because the site can't be scraped and returns 200 even on non valid links - could only work with a list of mame rom names)
 - **Nexus Mods** (maybe - could set a "Nexus Mods" tag and replace the nexus mods add-on then)
-- **OpenCritic**
+- **OpenCritic** (They have a tiered API that only allows 25 queries per day in the free tier.)
+- **Reddit** (Maybe a search for a subreddit to the game)
 
 ## Won't be supported
 
