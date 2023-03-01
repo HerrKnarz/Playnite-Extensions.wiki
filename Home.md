@@ -1,1 +1,1 @@
-Welcome to the Playnite-Extension-LinkUtilities wiki!
+Welcome to the Playnite-Extension wiki!
