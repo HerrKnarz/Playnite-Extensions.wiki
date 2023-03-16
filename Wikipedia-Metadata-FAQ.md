@@ -1,3 +1,13 @@
+## Why doesn't the addon find a game/finds something wrong on automatic metadata update, when it clearly is available on Wikipedia?
+Since Wikipedia isn't exclusive to video games and the names of games can be very general, searching for a game name can yield many results, that often don't really fit. Therefore the addon tries to find a match in the search results, that's most likely the wanted game. To do that it looks for the wollowing in the search results in that order:
+- Game name with "(video game)" added
+- Game name itself
+- Game name without additions like "Special Edition" etc at the end with "(video game)" added
+- Game name without additions like "Special Edition" etc at the end
+The search result also always has to have "video game" in its short description, to minimize results like "doom" not being a game at all. When matching it also removes all special characters and whitespaces from both sides, so for example "F.E.A.R." will be matched with "fear".
+
+Unfortunately that can't be 100% accurate, so sometimes a game won't be found at all, for example when "video game" is missing from the description, or the addon will fetch another page, even if it's no game at all, when it is named like the game and has "video game" in the description. Those cases can only be corrected by manual metadata updates, where you'll be able to choose the right page from the search results yourself.
+
 ## Why are the names of developer/publisher/people different for games that are from the same developer/publisher/people?
 Since Wikipedia is a community driven encyclopedia where everyone can write and edit articles, there always will be differences, because one writer thinks the first name can be abbreviated, while the next one doesn't etc. Unfortunately there's nothing I can do about that. You could help unify data like that by editing wikipedia articles yourself. An other option would be to use the [Library Management](https://playnite.link/addons.html#playnite-librarymanagement-plugin) addon for Playnite to rename and merge different data in tags, features, companies etc. For companies there's also my own extension [Company Companion](https://playnite.link/addons.html#CompanyCompanion_b76edaec-1aa8-48ef-83a4-2a49ab031029) to help with that.
 
