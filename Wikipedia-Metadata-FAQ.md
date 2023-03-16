@@ -1,5 +1,5 @@
 ## Why doesn't the addon find a game/finds something wrong on automatic metadata update, when it clearly is available on Wikipedia?
-Since Wikipedia isn't exclusive to video games and the names of games can be very general, searching for a game name can yield many results, that often don't really fit. Therefore the addon tries to find a match in the search results, that's most likely the wanted game. To do that it looks for the wollowing in the search results in that order:
+Since Wikipedia isn't exclusive to video games and the names of games can be very general, searching for a game name can yield many results, that often don't really fit. Therefore the addon tries to find a match in the search results, that's most likely the wanted game. To do that it looks for the following in the search results in that order:
 - Game name with "(video game)" added
 - Game name itself
 - Game name without additions like "Special Edition" etc at the end with "(video game)" added
