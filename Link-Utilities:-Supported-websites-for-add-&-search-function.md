@@ -17,6 +17,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 | IsThereAnyDeal          | yes                                                   | yes                               | v2.1        |
 | itch.io                 | yes (since 1.8 - if search returns only one result)   | yes (needs API key)               | v0.6        |
 | Lemon Amiga             | yes (since 1.8 - if search returns only one result)   | yes                               | v1.0        |
+| Map Genie               | yes                                                   | no (no proper search page or API) | v2.5        |
 | MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
 | MobyGames               | yes                                                   | yes                               | v0.4        |
 | NEC Retro               | yes                                                   | yes                               | v1.0        |
