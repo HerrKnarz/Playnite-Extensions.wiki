@@ -8,14 +8,17 @@ The following websites are supported in the add and/or search functionality. "Ad
 | Arcade Database         | yes (only for game roms following MAME naming scheme) | yes                               | v1.5        |
 | Co-Optimus              | yes (since 1.8 - if search returns only one result)   | yes                               | v1.3        |
 | Epic                    | yes                                                   | yes                               | v0.7        |
+| Gamepressure Guides     | yes                                                   | no (no proper search page or API) | v2.6        |
 | Gamer Guides            | yes                                                   | no (scraping not allowed)         | v1.3        |
 | Giant Bomb              | yes                                                   | yes                               | v1.8        |
 | GOG                     | yes                                                   | yes                               | v0.6        |
 | Hardcore Gaming 101     | yes                                                   | yes                               | v0.6        |
 | HowLongToBeat           | yes (if search returns only one result)               | yes                               | v2.1        |
 | IGN                     | yes                                                   | no (no proper search page or API) | v1.6        |
+| IGN Guides              | yes                                                   | no (no proper search page or API) | v2.6        |
 | IsThereAnyDeal          | yes                                                   | yes                               | v2.1        |
 | itch.io                 | yes (since 1.8 - if search returns only one result)   | yes (needs API key)               | v0.6        |
+| Lemon 64                | yes                                                   | yes                               | v3.0        |
 | Lemon Amiga             | yes (since 1.8 - if search returns only one result)   | yes                               | v1.0        |
 | Map Genie               | yes                                                   | no (no proper search page or API) | v2.5        |
 | MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
