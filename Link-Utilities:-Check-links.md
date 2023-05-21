@@ -11,8 +11,8 @@ A full list of HTTP status codes can be found on [Wikipedia](https://en.wikipedi
 ### OK (200)
 The typical status code a webpage returns, when it is found. This usually means, everything is ok. Sometimes the website redirects to another URL though, for example if the link structure was changed like on MobyGames recently. Often the old URL still works, but is redirected to the new one. If your don't want to see these links in your results, you can hide them in the addon settings.
 
-### Permanent Redirect (301)
-If a webpage has been moved to another URL, the website usually returns this code and redirects to the new location. This should be reflected by a different response URL. Sometimes websites also return this code, if the URL isn't found at all. In this case the response URL often is the homepage instead. On the other hand some sites simply redirect you and still return OK.
+### Permanent Redirect (301) / Found (302)
+If a webpage has been moved to another URL, the website usually returns one of these codes and redirects to the new location. This should be reflected by a different response URL. Sometimes websites also return this code, if the URL isn't found at all. In this case the response URL often is the homepage instead. On the other hand some sites simply redirect you and still return OK. If the response URL points to the page you actually want to open, you should replace the URL.
 
 ### Forbidden (403)
 This code is a little special. Usually it means, that you aren't permitted to open the page you are trying to reach, for example because you need to log in first. However some websites return this code, too, if you try to open the URL without JavaScript. Unfortunately the options to check links with Playnite don't support JavaScript and this code is returned. Two prominent example sites with this behavior are IGDB and Epic. If you get this code, I'd advice to click on the URL yourself. If your browser opens the page without any problem, the link should be ok.
