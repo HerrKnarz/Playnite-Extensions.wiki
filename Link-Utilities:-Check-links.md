@@ -22,3 +22,6 @@ This is the typical code returned if the URL points to a webpage that doesn't ex
 
 ### Internal Server Error (500) / Service Unavailable (503)
 These codes usually mean that the website itself isn't reachable or encounter an error while loading the page. Usually the link will be back to OK, when checked later. You should keep those links for some time and only remove them, if you always get this code, even after several days.
+
+### The status code column is empty
+This happens for some newer status codes that are missing in the dotnet version playnite uses. The most common case should be code 308 (Permanent Redirect) which ist sometimes returned on PCGamingWiki for example. This will be fixed with Playnite 11, when the game launcher transitioned to a newer version of dotnet.
