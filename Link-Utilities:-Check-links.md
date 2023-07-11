@@ -9,7 +9,7 @@ You can select links you want to remove or replace.
 A full list of HTTP status codes can be found on [Wikipedia](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes). The most common ones and their meaning for your links specifically are listed here.
 
 ### OK (200)
-The typical status code a webpage returns, when it is found. This usually means, everything is ok. Sometimes the website redirects to another URL though, for example if the link structure was changed like on MobyGames recently. Often the old URL still works, but is redirected to the new one. If your don't want to see these links in your results, you can hide them in the addon settings.
+The typical status code a webpage returns, when it is found. This usually means, everything is ok. Sometimes the website redirects to another URL though, for example if the link structure was changed like on MobyGames recently. Often the old URL still works, but is redirected to the new one. If you only want to see links, that aren't valid in your results, you can hide the ones that return 200 in the addon settings.
 
 ### Permanent Redirect (301) / Found (302)
 If a webpage has been moved to another URL, the website usually returns one of these codes and redirects to the new location. This should be reflected by a different response URL. Sometimes websites also return this code, if the URL isn't found at all. In this case the response URL often is the homepage instead. On the other hand some sites simply redirect you and still return OK. If the response URL points to the page you actually want to open, you should replace the URL.
