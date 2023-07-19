@@ -1,6 +1,8 @@
 # Overview
 Using the "Check links..." option in the game menu, you can check, if the links of all selected games are reachable and return the correct webpage. After checking a dialog will show you the results like this.
 
+![Check links result window](https://raw.githubusercontent.com/HerrKnarz/Playnite-Extensions/master/screenshots/LinkUtilitiesCheckWindow.png)
+
 "Link name" and "URL" are the name and URL of the link in your library. "Status code" is the code returned by the website and "Response URL" ist the URL that is actually returned. "equal" is checked, if URL and Response URL are the same to easily find mismatches, for example when the website redirects the URL. Both URL fields are clickable and open the respective URL in your standard browser.
 
 You can select links you want to remove or replace.
