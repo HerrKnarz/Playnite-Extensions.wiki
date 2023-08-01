@@ -6,6 +6,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 |-------------------------|-------------------------------------------------------|-----------------------------------|-------------|
 | Adventure Gamers        | yes (if search returns only one result)               | yes                               | v2.1        |
 | Arcade Database         | yes (only for game roms following MAME naming scheme) | yes                               | v1.5        |
+| Backloggd               | yes                                                   | yes                               | v3.4        |
 | Co-Optimus              | yes (since 1.8 - if search returns only one result)   | yes                               | v1.3        |
 | Epic                    | yes                                                   | yes                               | v0.7        |
 | Gamepressure Guides     | yes                                                   | no (no proper search page or API) | v2.6        |
@@ -23,6 +24,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 | Map Genie               | yes                                                   | no (no proper search page or API) | v2.5        |
 | MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
 | MobyGames               | yes                                                   | yes                               | v0.4        |
+| Mod DB                  | yes                                                   | yes                               | v3.4        |
 | NEC Retro               | yes                                                   | yes                               | v1.0        |
 | Nintendo Wiki           | yes                                                   | yes                               | v1.6        |
 | PCGamingWiki            | yes                                                   | yes                               | v0.4        |
