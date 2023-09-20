@@ -11,6 +11,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 | Epic                    | yes                                                   | yes                               | v0.7        |
 | Gamepressure Guides     | yes                                                   | no (no proper search page or API) | v2.6        |
 | Gamer Guides            | yes                                                   | no (scraping not allowed)         | v1.3        |
+| GG.deals                | yes                                                   | no (scraping not allowed)         | v3.5        |
 | Giant Bomb              | yes                                                   | yes                               | v1.8        |
 | GOG                     | yes                                                   | yes                               | v0.6        |
 | Hardcore Gaming 101     | yes                                                   | yes                               | v0.6        |
