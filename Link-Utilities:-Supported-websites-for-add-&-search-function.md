@@ -14,6 +14,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 | GG.deals                | yes                                                   | no (scraping not allowed)         | v3.5        |
 | Giant Bomb              | yes                                                   | yes                               | v1.8        |
 | GOG                     | yes                                                   | yes                               | v0.6        |
+| Grouvee                 | yes (if search returns only one result)               | yes                               | v3.6        |
 | Hardcore Gaming 101     | yes                                                   | yes                               | v0.6        |
 | HowLongToBeat           | yes (if search returns only one result)               | yes                               | v2.1        |
 | IGN                     | yes                                                   | no (no proper search page or API) | v1.6        |
