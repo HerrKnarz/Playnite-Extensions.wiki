@@ -35,6 +35,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 | SNK Wiki                | yes                                                   | yes                               | v1.6        |
 | Steam                   | yes (since 1.8 - if search returns only one result)   | yes                               | v0.6        |
 | StrategyWiki            | yes                                                   | yes                               | v1.0        |
+| TV Tropes               | yes                                                   | no (scraping not allowed)         | v3.6        |
 | Wikipedia               | yes                                                   | yes                               | v0.4        |
 | Zophar's Domain (Music) | yes (since 1.8 - if search returns only one result)   | yes                               | v1.6        |
 
