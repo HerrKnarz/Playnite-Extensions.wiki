@@ -25,7 +25,7 @@ The following websites are supported in the add and/or search functionality. "Ad
 | Lemon Amiga             | yes (since 1.8 - if search returns only one result)   | yes                               | v1.0        |
 | Map Genie               | yes                                                   | no (no proper search page or API) | v2.5        |
 | MetaCritic              | yes (for each platform the game has)                  | no (scraping not allowed)         | v0.6        |
-| MobyGames               | yes                                                   | yes                               | v0.4        |
+| MobyGames               | yes (only if search returns only one result since v3.6)  | yes                               | v0.4        |
 | Mod DB                  | yes                                                   | yes                               | v3.4        |
 | NEC Retro               | yes                                                   | yes                               | v1.0        |
 | Nintendo Wiki           | yes                                                   | yes                               | v1.6        |
