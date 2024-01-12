@@ -36,3 +36,9 @@ Since you can't use every possible character in an URL, most websites use differ
 
 Depending on the website, you'll need to combine these options to generate the desired link. There's a text box on the bottom of the settings tag to test the settings out. If an URL doesn't contain the game name, you don't need to tick any of these boxes.
 
+## Verifying options
+To verify, if a link really exists on the website, Link Utilities will try to reach that URL and process the return value. Unfortunately not all websites simply return the "OK" code if the URL is valid or sometimes do that, despite redirecting to the home page for example. Because of that you have some options to adapt to the behavior of said websites.
+
+* **Allow redirects** - The link will be considered valid, even if the website redirects to another page (or at least sends a redirect signal).
+* **Returns the same URL** - The link will only be considered valid, if the website returns exactly the same url and doesn't change it.
+* **Needs to be checked** - When unticked, the link won't be checked and always counts as valid. This is only useful for sites, where you can be sure, that the URL exists. SteamDB is a good example, because it has links for all steam games via the steam ID.
