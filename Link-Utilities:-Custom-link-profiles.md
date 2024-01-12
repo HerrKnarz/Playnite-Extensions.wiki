@@ -1,14 +1,14 @@
 Work in progress help page for an upcoming feature of Link Utilities!
 
 # Overview
-Using custom link profiles you can basically add other websites to be linked via Link Utilities. For that to work the website must have pages with URLs, that can be found via the game name, steam ID, GOG ID or rom name (mostly the fixed rom names MAME uses) and have no other variable parts like their own internal IDs for example. MobyGames couldn't be added that way, because they have their own ID in the URL. PCGamingWiki would work, because their URLs only use the game name as a variable part.
+Using custom link profiles you can basically add other websites to be linked via Link Utilities. For that to work the website must have pages with URLs, that can be found via the game name, steam ID, GOG ID or rom name (mostly the fixed rom names MAME uses) and have no other variable parts like their own internal IDs for example. MobyGames couldn't be added that way, because they have their own ID in the URL. PCGamingWiki would work, because their URLs only use the game name as a variable part. Added websites will the appear in the "Add link" menu and will behave exactly like all other links.
 
-Another use case for custom link profiles is to provide an easy way to search for a game on a specific site by opening the search page in a web browser. Combined with the bookmarklet function of Link Utilities you can add links to sites that won't work otherwise.
+Another use case for custom link profiles is to provide an easy way to search for a game on a specific site by opening the search page in a web browser. Combined with the bookmarklet function of Link Utilities you can add links to sites that won't work otherwise. The search links will then appear in the "Open browser search" menu. For each website you can add either the "Game URL", "Browser search URL" or both.
 
 Custom link profiles unfortunately can't be used to add websites to the internal "Search link" function of Link Utilities, because that would require much more involved steps to interpret the search results, that can't be easily parameterized.
 
 # How does it work?
-To add a website as a custom link profile you need to click add on the custom link profiles tab in the Link Utilities settings, then provide a name for the link to be added, the URL to the game with placeholders for the variable parts and optionally tick some of the checkboxes to modify, how the game name will be formatted and how the link will be verified. You can also provide an URL to open the search page of that website with the game name filled in. This will also work without a game URL then.
+To add a website as a custom link profile you need to click add on the custom link profiles tab in the Link Utilities settings, then provide a name for the link to be added, the "Game URL" to the game with placeholders for the variable parts and optionally tick some of the checkboxes to modify, how the game name will be formatted and how the link will be verified. You can also provide an URL to open the search page of that website with the game name filled in. This will also work without a game URL then.
 
 ## Placeholders
 You can use the following placeholders in the game url:
