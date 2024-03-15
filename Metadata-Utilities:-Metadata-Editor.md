@@ -19,4 +19,7 @@ Here you'll see all metadata items that meet the filter criteria you set on the 
 - You can select more than one item by holding CTRL while clicking on individual items. If you want to select a range, click on the first item you want to select and then hold Shift while clicking on the last one. That way every item in between will be selected, too.
 - The grid has a context menu opened by right clicking that contains the same options as the buttons below the grid (except for "Remove unused").
 
+Under the grid you'll find the following buttons:
+
 - **Add new item** - this button opens a dialog to add a new metadata item. It is split by type, prefix (if you defined some in the settings) and name. The type and prefix of the currently selected item in the grid will be preset.
+- **Merge** - This button is only active if you have selected at least two items in the grid. It allows you to merge the selected items into one. The item you selected first in the grid will be preset, but you can change what item they will be merged into in the merge dialog. If you tick the "Save as merge rule" chekbox in the merge dialog, the merge action will be added as a new rule to the addon settings. If a rule with the same target already exists, the items will be added to it. Those rules can then be executed when editing metadata to merge them automatically in the future.
