@@ -18,8 +18,18 @@ Here you'll see all metadata items that meet the filter criteria you set on the 
 - If you have defined prefixes in the addon settings, the name column will only contain the part after the prefix.
 - You can select more than one item by holding CTRL while clicking on individual items. If you want to select a range, click on the first item you want to select and then hold Shift while clicking on the last one. That way every item in between will be selected, too.
 - The grid has a context menu opened by right clicking that contains the same options as the buttons below the grid (except for "Remove unused").
+- The "Game count" columns shows how many games have the metadata item assigned. Per default that includes hidden games. You can tick a checkbox in the addon settings to ignore those in the game count and game grid.
 
-Under the grid you'll find the following buttons:
+Below the grid you'll find the following buttons:
 
 - **Add new item** - this button opens a dialog to add a new metadata item. It is split by type, prefix (if you defined some in the settings) and name. The type and prefix of the currently selected item in the grid will be preset.
 - **Merge** - This button is only active if you have selected at least two items in the grid. It allows you to merge the selected items into one. The item you selected first in the grid will be preset, but you can change what item they will be merged into in the merge dialog. If you tick the "Save as merge rule" chekbox in the merge dialog, the merge action will be added as a new rule to the addon settings. If a rule with the same target already exists, the items will be added to it. Those rules can then be executed when editing metadata to merge them automatically in the future.
+- **Change type** - with this button you can easily change the type of the selected metadata items to convert a genre into a tag for example. This one also has the option to save the action as a merge rule.
+- **Remove** - This button simply removes the selected metadata items from the database. You can decide, if you want to add the items to the "unwanted list", so they'll get removed automatically next time. If you always want to add items you remove here to that list, you can tick the corresponding checkbox in the settings and you won't get asked anymore.
+- **Remove unused** - This button removes all metadata items from the five supported types. That aren't used in a game. If you activated the checkbox in the addon settings to ignore hidden games, "unused" means not used in a game, that isn't hidden!
+
+### Related games
+This grid simply shows the games, that have the currently selected item assigned. When selecting more than one item, it shows the games of the first item. In this grid you can sort by multiple columns as well and also select more than one game at a time. With the Button "Remove" below the grid or in its context menu you can remove the metadata item from all selected games at once.
+
+## Other things to know
+- When closing the metadata editor with the "close" button it saves its width and height as well as the ticked type comboboxes. so when you open the editor next time, those will be restored. It doesn't save the position of the window, search term or the boxes for unused games and grouping of matching items, though. If you exit the window with the X button on the top right, the dimensions and checkboxes won't be saved. That way you can close the window without resetting your default settings after changing some stuff you don't do regularily.
