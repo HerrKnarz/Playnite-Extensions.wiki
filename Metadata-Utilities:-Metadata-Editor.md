@@ -28,7 +28,7 @@ Below the grid you'll find the following buttons:
 - **Remove unused** - This button removes all metadata items from the five supported types. That aren't used in a game. If you activated the checkbox in the addon settings to ignore hidden games, "unused" means not used in a game, that isn't hidden!
 
 ## Related games
-This grid simply shows the games, that have the currently selected item assigned. When selecting more than one item, it shows the games of the first item. In this grid you can sort by multiple columns as well and also select more than one game at a time. With the Button "Remove" below the grid or in its context menu you can remove the metadata item from all selected games at once.
+This grid simply shows the games, that have the currently selected item assigned. When selecting more than one item, it shows the games of the first item. In this grid you can sort by multiple columns as well and also select more than one game at a time. With the Button "Remove" below the grid or in its context menu you can remove the metadata item from all selected games at once. If you don't want to see all the columns it offers, you can simply deactivate some of them in the addon settings.
 
 ## Other things to know
 - When closing the metadata editor with the "close" button it saves its width and height as well as the ticked type comboboxes and when you open the editor next time, those will be restored. It doesn't save the position of the window, search term or the boxes for unused games and grouping of matching items, though. If you exit the window with the X button on the top right, the dimensions and checkboxes won't be saved. That way you can close the window without resetting your default settings after changing some stuff you don't do regularily.
