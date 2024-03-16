@@ -1,4 +1,3 @@
-# Merge Rules
 The main purpose of Metadata Utilities is to streamline your metadata like categories, features, genres, series and tags. The different metadata providers unfortunately often have very different opinions what a feature or tag is or how to call it. That's where the merge rules come in. With these you can define which metadata items of the types mentioned above should be merged into one and how that one should be called.
 
 ## How to add and edit merge rules
