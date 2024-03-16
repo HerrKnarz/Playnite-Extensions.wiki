@@ -2,7 +2,7 @@ Welcome to the Playnite-Extension wiki!
 
 # Table of Contents
 ## Link Utilities
-- [Supported websites for add & search function](Link-Utilities:-Supported-websites-for-add-&-search-function)
+- [Supported websites for add & search function](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Supported-websites-for-add-&-search-function)
 - [FAQ](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities-FAQ)
 - [Check links](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Check-links)
 - [Custom link profiles](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Custom-link-profiles)
