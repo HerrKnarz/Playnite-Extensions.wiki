@@ -1,0 +1,4 @@
+# Prefixes
+You can define prefixes in the addon settings under the "Prefixes" tab to further categorize your metadata types. These prefixes can then be filtered, sorted and changed in the Metadata Editor. The corresponding comboboxes will only appear, if you have at least one prefix defined.
+
+If you want a whitespace between the prefix and the item name, you need to add it to the prefix. So if you for example have a tag like "[art style] realistic", you need to add "[art style] " as your prefix. In the Metadata editor the tag will then have this prefix and the name will be shown as "realistic".
