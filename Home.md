@@ -1,5 +1,3 @@
-Welcome to the Playnite-Extension wiki!
-
 # Table of Contents
 ## Link Utilities
 - [Supported websites for add & search function](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Supported-websites-for-add-&-search-function)
