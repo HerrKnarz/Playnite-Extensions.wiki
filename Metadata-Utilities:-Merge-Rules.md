@@ -2,6 +2,8 @@ The main purpose of Metadata Utilities is to streamline your metadata like categ
 
 ## How to add and edit merge rules
 
+![Metadata Editor window](https://raw.githubusercontent.com/HerrKnarz/Playnite-Extensions/master/screenshots/MetadataUtilitiesMergeSettings.png)
+
 Let's say you want to combine the PCGamingWiki features "Partial Controller Support" and "Full Controller Support" as well as the Steam tag "Hardware/Input: Controller" into one feature called "Controller Support". To make a merge rule out of that, you have two options.
 
 ### 1. Metadata Editor
@@ -9,6 +11,8 @@ Open the Metadata Editor window, search for "Controller" and select all the resu
 
 ### 2. Merge Rule Editor
 Go into the addon settings and click the "Merging" tab. Then click the Plus-button below the left grid. That opens the Merge Rule Editor. This window is very similar to the Metadata Editor. You can search and filter the metadata you want and then select all you want to merge by ticking their checkbox.
+
+![Metadata Editor window](https://raw.githubusercontent.com/HerrKnarz/Playnite-Extensions/master/screenshots/MetadataUtilitiesMergeRuleEditor.png)
 
 On the top left are the fields for type and name the merged item will then have. To copy the value of one of the items you want to merge into it, click the small buttom to the left of that item.
 
