@@ -30,8 +30,8 @@ If you rename metadata items and have Merge Rules that merge items into that ite
 
 That affects all means of renaming metadata items (using the Library Manager window, the addon's Metadata Editor or other addons). This option however only renames the target of the merge rule, not the items you want to merge. That way you can clean up your metadata names and still merge the ones that come in with the wrong old names via new metadata imports.
 
-###Keep it simple!
+### Keep it simple!
 You should try to keep your merge rules simple. The addon isn't designed to recursively execute nerge rules (it will only apply them alphabetically once each run). You can add items to merge into a merge rule that themselves are already the target of another rule, but that will probably lead to undesired results.
 
-###Merging merge rules
+### Merging merge rules
 If you want to merge two merge rules into one, you can do that by simply editing one of them and changing the target name/type to the target of the other rule. The addon will then ask you, if you want to merge both rules, replace the other one or cancel the edit when you click save. That also applies, if you add a new rule and accidentally (or intenionally) use the same target as one of the already existing rules.
