@@ -1,1 +1,16 @@
 Welcome to the Playnite-Extension wiki!
+
+# Table of Contents
+## Link Utilities
+- [Supported websites for add & search function](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Supported-websites-for-add-&-search-function)
+- [FAQ](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities-FAQ)
+- [Check links](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Check-links)
+- [Custom link profiles](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-Custom-link-profiles)
+- [URL handler and bookmarklet](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Link-Utilities:-URL-handler-and-bookmarklet)
+
+## Metadata Utilities
+
+## Others
+- [Company Companion FAQ](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Company-Companion-FAQ)
+- [Quick Add quick start guide](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Quick-Add-quick-start-guide)
+- [Wikipedia Metadata FAQ](https://github.com/HerrKnarz/Playnite-Extensions/wiki/Wikipedia-Metadata-FAQ)
