@@ -1,5 +1,7 @@
 The Metadata Editor is the heart of the addon and probably the part you will spend most of your time with. It is designed make managing your metadata more convenient and add features the default library manager is missing. At the moment it's limited to categories, features, genres, series and tags, though, because in my experience those are the ones in need of management the most and often overlap quite a bit, since different metadata providers use very different names for their features, genres, tags etc. and also often mix stuff around. The Metadata Editor gives you the tools to clean up that mess and keep it clean.
 
+![Metadata Editor window](https://raw.githubusercontent.com/HerrKnarz/Playnite-Extensions/master/screenshots/MetadataUtilitiesMetadataEditor.png)
+
 The editor is composed of three main parts. On the left you find the filter you can use to find the metadata you are looking for. In the middle is the grid with the actual metadata and on the right you find the games, that have the selected metadata item assigned.
 
 ## Filter
