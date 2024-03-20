@@ -1,5 +1,3 @@
-Work in progress help page for an upcoming feature of Link Utilities!
-
 # Overview
 Using custom link profiles you can basically add other websites to be linked via Link Utilities. For that to work the website must have pages with URLs, that can be found via the game name, steam ID, GOG ID or rom name (mostly the fixed rom names MAME uses) and have no other variable parts like their own internal IDs for example. MobyGames couldn't be added that way, because they have their own ID in the URL. PCGamingWiki would work, because their URLs only use the game name as a variable part. Added websites will the appear in the "Add link" menu and will behave exactly like all other links.
 
