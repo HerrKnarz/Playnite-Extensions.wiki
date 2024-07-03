@@ -1,11 +1,11 @@
-The Metadata Editor is the heart of the addon and probably the part you will spend most of your time with. It is designed make managing your metadata more convenient and add features the default library manager is missing. At the moment it's limited to categories, features, genres, series and tags, though, because in my experience those are the ones in need of management the most and often overlap quite a bit, since different metadata providers use very different names for their features, genres, tags etc. and also often mix stuff around. The Metadata Editor gives you the tools to clean up that mess and keep it clean.
+The Metadata Editor is the heart of the addon and probably the part you will spend most of your time with. It is designed make managing your metadata more convenient and add features the default library manager is missing. At the moment it's limited to age ratings, categories, features, genres, series and tags, though, because in my experience those are the ones in need of management the most and often overlap quite a bit, since different metadata providers use very different names for their features, genres, tags etc. and also often mix stuff around. The Metadata Editor gives you the tools to clean up that mess and keep it clean.
 
 ![Metadata Editor window](https://raw.githubusercontent.com/HerrKnarz/Playnite-Extensions/master/screenshots/MetadataUtilitiesMetadataEditor.png)
 
 The editor is composed of three main parts. On the left you find the filter you can use to find the metadata you are looking for. In the middle is the grid with the actual metadata and on the right you find the games, that have the selected metadata item assigned.
 
 ## Filter
-- **Search box:** here you can search for metadata names. Everything that contains the entered text are found. At the moment no options like AND or OR are supported.
+- **Search box:** here you can search for metadata names. The search supports regular expressions to allow for very specific searches. Keywords like "or" or "and" are not supported, but the same can be achieved with regex.
 - **Prefix combobox:** You'll only see this one, if you have defined prefixes in the addon settings. It contains all your prefixes and shows only items with the selected prefix then.
 - **type check boxes:** If you only want to see specific types of metadata, you can unselect the ones you want to hide here.
 - **Hide unused items:** Does what it says. Every item with a game count of 0 will be hidden.
@@ -29,7 +29,7 @@ Below the grid you'll find the following buttons:
 - **Remove unused** - This button removes all metadata items from the five supported types. That aren't used in a game. If you activated the checkbox in the addon settings to ignore hidden games, "unused" means not used in a game, that isn't hidden!
 
 ## Related games
-This grid simply shows the games, that have the currently selected item assigned. When selecting more than one item, it shows the games of the first item. In this grid you can sort by multiple columns as well and also select more than one game at a time. With the Button "Remove" below the grid or in its context menu you can remove the metadata item from all selected games at once. If you don't want to see all the columns it offers, you can simply deactivate some of them in the addon settings.
+This grid simply shows the games, that have the currently selected item assigned. When selecting more than one item, it shows the games of the first item. In this grid you can sort by multiple columns as well and also select more than one game at a time. With the Button "Remove" below the grid or in its context menu you can remove the metadata item from all selected games at once. With the button "Add games" you can add more games to the selected metadata item instead. If you don't want to see all the columns the grid offers, you can simply deactivate some of them in the addon settings.
 
 ## Other things to know
 - When closing the metadata editor with the "close" button it saves its width and height as well as the ticked type comboboxes and when you open the editor next time, those will be restored. It doesn't save the position of the window, search term or the boxes for unused games and grouping of matching items, though. If you exit the window with the X button on the top right, the dimensions and checkboxes won't be saved. That way you can close the window without resetting your default settings after changing some stuff you don't do regularily.
